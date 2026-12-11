@@ -26,7 +26,7 @@ st.caption("Analisis Regresi Poisson Tahun 2023–2025")
 @st.cache_data
 def baca_data():
 
-    df = pd.read_csv("data_padi.csv", encoding="utf-8-sig")
+    df = pd.read_csv("Luas Panen, Produktivitas, dan Produksi Padi.csv")
 
     data = df.iloc[1:].copy()
 
